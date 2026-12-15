@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+backups/
+backup_*/
+old_firmware/
+*.log
+*.h264
+*.mp4
+*.tar.gz
+.venv/
+venv/
+.env
+*.pem
+*.key
+.vscode/
+
+# Temporary editor files
+*.swp
+*.swo
+
+# Old calibration configurations
+*_before_*.json
+*_initial.json
